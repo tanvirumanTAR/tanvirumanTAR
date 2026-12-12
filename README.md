@@ -12,6 +12,10 @@
   <a href="https://drive.google.com/drive/folders/18_UcB5jJ7C2WrA3j-4E6H4tDy-j_Gtcj?usp=drive_link">
   <img src="https://img.shields.io/badge/Resume-View-1e88e5?style=flat-square&logo=readthedocs">
 </a>
+  </a>
+<a href="https://tanvirumans-lab.vercel.app/">
+  <img src="https://img.shields.io/badge/LAB-Explore-7c3aed?style=flat-square&labelColor=4c1d95&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik05IDNoNk0xMCAzdjZMNC41IDE4LjVBMS43IDEuNyAwIDAgMCA2IDIxaDEyYTEuNyAxLjcgMCAwIDAgMS41LTIuNUwxNCA5VjMiLz48cGF0aCBkPSJNNy41IDE1aDkiLz48L3N2Zz4=" alt="Lab">
+</a>
 </p>
 
 
